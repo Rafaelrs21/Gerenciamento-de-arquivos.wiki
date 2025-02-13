@@ -11,4 +11,5 @@
 - Iasmim Silveira - Arquiteto
 - Breno Lobato - Desenvolvedor 
 - Lucio Rubens - Analista de requisito
+- Gabriel Fonseca - QA
 
