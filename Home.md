@@ -17,3 +17,9 @@
 - Miguel Wiest - Desenvolvedor
 - Gabriel Fonseca - QA
 - Tao Hansen - QA
+### Foco da primeira roda:
+- Documentação do projeto
+- Implementação e organização da arquitetura MVC
+- Definir classes do projeto: Usuário, arquivo e pasta
+- Criação das classes do projeto e criação dos métodos
+
