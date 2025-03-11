@@ -42,5 +42,5 @@ dados e possibilitar a recuperação de versões antigas
 ### Foco da primeira roda:
 - Documentação do projeto
 - Implementação e organização da arquitetura MVC
-- Definir classes do projeto: Usuário, arquivo e pasta
+- Definir classes do projeto: User, File e Folder
 - Criação das classes do projeto e criação dos métodos
