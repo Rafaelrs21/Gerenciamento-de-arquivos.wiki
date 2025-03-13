@@ -9,7 +9,7 @@
 - Gabriel Fonseca
 - Miguel Wiest
 
-## Priridades: Requisitos 1 a 4
+## Prioridades: Requisitos 1 a 4
 
 ### Cadastro e Autenticação de Usuários
 - 1° Registro de novos usuários e login seguro.
