@@ -11,13 +11,13 @@
 
 ## Prioridades: Requisitos 5 e 8
 
-## 5 - Controle de Permissões:
-1° Controle granular de permissões para cada usuário, permitindo definir quem
+## Controle de Permissões:
+- 1° Controle granular de permissões para cada usuário, permitindo definir quem
 pode visualizar, editar ou excluir cada documento.
-2° O Definição de grupos de usuários com permissões predefinidas (ex: equipe,
+- 2° O Definição de grupos de usuários com permissões predefinidas (ex: equipe,
 gerentes, administradores).
 
-## 8 - Interface Intuitiva e Responsiva:
+## Interface Intuitiva e Responsiva:
 1° Interface de usuário (UI) clara, simples e intuitiva para facilitar a navegação.
 2° ○ Design responsivo, permitindo que o sistema seja acessado facilmente por
 desktop, tablet ou smartphone.
@@ -31,3 +31,5 @@ Testes e refact: Gabriel e Rafael
 ### Foco da segunda roda:
 - Fazer a interface de user
 - Fazer os controles de permissão de user
+- Teste com Selenium para a interface de user
+- 80% de testes em todo o sistema
