@@ -18,15 +18,15 @@ pode visualizar, editar ou excluir cada documento.
 gerentes, administradores).
 
 ## Interface Intuitiva e Responsiva:
-1° Interface de usuário (UI) clara, simples e intuitiva para facilitar a navegação.
-2° ○ Design responsivo, permitindo que o sistema seja acessado facilmente por
+- 1° Interface de usuário (UI) clara, simples e intuitiva para facilitar a navegação.
+- 2° ○ Design responsivo, permitindo que o sistema seja acessado facilmente por
 desktop, tablet ou smartphone.
 
 
 ## Segunda roda:
-Web: Iasmim e Breno 
-Permissão de user: Lucio e Tao
-Testes e refact: Gabriel e Rafael
+- Web: Iasmim e Breno 
+- Permissão de user: Lucio e Tao
+- Testes e refact: Gabriel e Rafael
 
 ### Foco da segunda roda:
 - Fazer a interface de user
