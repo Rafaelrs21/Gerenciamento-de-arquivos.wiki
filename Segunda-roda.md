@@ -27,6 +27,7 @@ desktop, tablet ou smartphone.
 - Web: Iasmim e Breno 
 - Permissão de user: Lucio e Tao
 - Testes e refact: Gabriel e Rafael
+- Files e Folder: Miguel
 
 ### Foco da segunda roda:
 - Fazer a interface de user
