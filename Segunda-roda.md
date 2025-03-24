@@ -9,13 +9,19 @@
 - Gabriel Fonseca
 - Miguel Wiest
 
-## Prioridades: Requisitos 5 e 8
+## Prioridades: Requisitos 5,6 e 8
 
 ## Controle de Permissões:
 - 1° Controle granular de permissões para cada usuário, permitindo definir quem
 pode visualizar, editar ou excluir cada documento.
 - 2° O Definição de grupos de usuários com permissões predefinidas (ex: equipe,
 gerentes, administradores).
+
+## Colaboração em Documentos:
+- 1° Funcionalidade de comentários, permitindo que os usuários deixem feedback
+diretamente nos documentos.
+- 2° ○ Edição colaborativa em tempo real para documentos compatíveis (como
+documentos de texto e planilhas).
 
 ## Interface Intuitiva e Responsiva:
 - 1° Interface de usuário (UI) clara, simples e intuitiva para facilitar a navegação.
@@ -25,7 +31,8 @@ desktop, tablet ou smartphone.
 
 ## Segunda roda:
 - Web: Iasmim e Breno 
-- Permissão de user: Lucio e Tao
+- Permissão de user: Lucio 
+- Colaboração em Documentos: Tao
 - Testes e refact: Gabriel e Rafael
 - Files e Folder: Miguel
 
